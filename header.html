@@ -1,0 +1,52 @@
+<header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center space-x-2 group">
+                <div class="w-9 h-9 bg-blue-500 rounded-lg flex items-center justify-center group-hover:bg-blue-600 transition-colors duration-200">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                </div>
+                <span class="text-xl font-bold text-slate-900 tracking-tight">NexaTech</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="nav-link text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors duration-200">Home</a>
+                <a href="about.html" class="nav-link text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors duration-200">About</a>
+                <a href="products.html" class="nav-link text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors duration-200">Products</a>
+                <a href="services.html" class="nav-link text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors duration-200">Services</a>
+                <a href="contact.html" class="nav-link text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors duration-200">Contact</a>
+                <a href="contact.html" class="inline-flex items-center px-5 py-2.5 bg-blue-500 text-white text-sm font-medium rounded-lg hover:bg-blue-600 transition-colors duration-200">
+                    Get Started
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden relative w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-100 transition-colors duration-200" aria-label="Toggle menu">
+                <div class="hamburger-lines">
+                    <span class="block w-5 h-0.5 bg-slate-700 transition-all duration-300 origin-center"></span>
+                    <span class="block w-5 h-0.5 bg-slate-700 mt-1.5 transition-all duration-300"></span>
+                    <span class="block w-5 h-0.5 bg-slate-700 mt-1.5 transition-all duration-300 origin-center"></span>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="md:hidden fixed inset-0 top-20 bg-white/95 backdrop-blur-sm transform translate-x-full transition-transform duration-300 ease-in-out z-40">
+        <nav class="flex flex-col px-6 py-8 space-y-1">
+            <a href="index.html" class="nav-link mobile-nav-link block px-4 py-3 text-base font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors duration-200">Home</a>
+            <a href="about.html" class="nav-link mobile-nav-link block px-4 py-3 text-base font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors duration-200">About</a>
+            <a href="products.html" class="nav-link mobile-nav-link block px-4 py-3 text-base font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors duration-200">Products</a>
+            <a href="services.html" class="nav-link mobile-nav-link block px-4 py-3 text-base font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors duration-200">Services</a>
+            <a href="contact.html" class="nav-link mobile-nav-link block px-4 py-3 text-base font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors duration-200">Contact</a>
+            <div class="pt-4">
+                <a href="contact.html" class="block w-full text-center px-5 py-3 bg-blue-500 text-white font-medium rounded-lg hover:bg-blue-600 transition-colors duration-200">
+                    Get Started
+                </a>
+            </div>
+        </nav>
+    </div>
+</header>
